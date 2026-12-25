@@ -1,0 +1,926 @@
+[
+  {
+    "id": "base-rbi",
+    "title": "How the Reserve Bank of India began",
+    "category": "GK",
+    "source": "RBI",
+    "url": "https://rbi.org.in/scripts/AboutUsDisplay.aspx",
+    "summary": "The RBI Act dates to 1934. The central bank began operations in 1935.",
+    "points": [
+      "The RBI opened on 1 April 1935.",
+      "Its Central Office moved from Kolkata to Mumbai in 1937.",
+      "Nationalisation in 1949 made the Government of India its sole owner."
+    ],
+    "question": "Which event took place in 1949?",
+    "options": [
+      "Passage of the RBI Act",
+      "Opening of the RBI",
+      "Nationalisation of the RBI",
+      "Move to Mumbai"
+    ],
+    "answer": 2,
+    "explanation": "The RBI began in 1935 under private ownership. The government took full ownership in 1949."
+  },
+  {
+    "id": "base-sebi",
+    "title": "SEBI and the securities market",
+    "category": "GK",
+    "source": "SEBI",
+    "url": "https://www.sebi.gov.in/about-sebi.html",
+    "summary": "SEBI protects investors, regulates the securities market and supports its development.",
+    "points": [
+      "SEBI stands for Securities and Exchange Board of India.",
+      "The government first set it up by resolution in April 1988.",
+      "The SEBI Act gave the Board statutory status in 1992."
+    ],
+    "question": "When did SEBI acquire statutory status?",
+    "options": [
+      "1988",
+      "1992",
+      "1999",
+      "2003"
+    ],
+    "answer": 1,
+    "explanation": "The 1988 resolution created SEBI. The 1992 Act gave it statutory powers."
+  },
+  {
+    "id": "base-nabard",
+    "title": "NABARD and rural credit",
+    "category": "GK",
+    "source": "NABARD",
+    "url": "https://www.nabard.org/auth/writereaddata/File/Particulars%20of%20its%20Organization%2C%20Functions%20and%20its%20Duties.pdf",
+    "summary": "The National Bank for Agriculture and Rural Development supports rural finance and infrastructure.",
+    "points": [
+      "NABARD began on 12 July 1982.",
+      "It refinances cooperative banks and regional rural banks for seasonal farm operations.",
+      "Its Rural Infrastructure Development Fund helps finance public projects."
+    ],
+    "question": "Which institution provides refinance to regional rural banks for seasonal farm operations?",
+    "options": [
+      "PFRDA",
+      "IRDAI",
+      "SEBI",
+      "NABARD"
+    ],
+    "answer": 3,
+    "explanation": "NABARD funds rural lenders so they can extend credit for agricultural operations."
+  },
+  {
+    "id": "base-irdai",
+    "title": "IRDAI and policyholder protection",
+    "category": "GK",
+    "source": "India Code",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_45_00001_199941_1517807320115&filename=a1999-41.pdf&type=actfile",
+    "summary": "The Insurance Regulatory and Development Authority of India oversees the insurance sector.",
+    "points": [
+      "Section 14 of the IRDA Act, 1999 sets out the authority’s responsibilities.",
+      "IRDAI oversees insurer registration and the conduct of insurance intermediaries.",
+      "Its policyholder protection duties cover nominations and claim settlement."
+    ],
+    "question": "Which regulator oversees insurer registration in India’s domestic insurance market?",
+    "options": [
+      "IRDAI",
+      "PFRDA",
+      "IBBI",
+      "SEBI"
+    ],
+    "answer": 0,
+    "explanation": "The IRDA Act assigns insurance regulation and policyholder protection to IRDAI."
+  },
+  {
+    "id": "base-pfrda",
+    "title": "PFRDA and pension funds",
+    "category": "GK",
+    "source": "PFRDA",
+    "url": "https://www.pfrda.org.in/en/about-us/authority/about-authority",
+    "summary": "The Pension Fund Regulatory and Development Authority oversees the National Pension System.",
+    "points": [
+      "The government formed an interim authority in 2003.",
+      "Parliament enacted the PFRDA Act in 2013. It took effect on 1 February 2014.",
+      "PFRDA regulates pension funds and protects subscribers’ interests."
+    ],
+    "question": "The PFRDA Act was enacted in 2013. When did it take effect?",
+    "options": [
+      "1 January 2004",
+      "1 May 2009",
+      "1 February 2014",
+      "1 April 2016"
+    ],
+    "answer": 2,
+    "explanation": "The Act came into force on 1 February 2014, after its enactment in September 2013."
+  },
+  {
+    "id": "base-ifsca",
+    "title": "IFSCA and GIFT City",
+    "category": "GK",
+    "source": "IFSCA",
+    "url": "https://ifsca.gov.in/Pages/Contents/About_Us",
+    "summary": "IFSCA is the unified regulator for India’s International Financial Services Centres.",
+    "points": [
+      "The IFSCA Act of 2019 provided the legal framework.",
+      "The authority began on 27 April 2020.",
+      "Its headquarters are in GIFT City, Gandhinagar, Gujarat."
+    ],
+    "question": "Where is the headquarters of the International Financial Services Centres Authority?",
+    "options": [
+      "Mumbai",
+      "Gandhinagar",
+      "Hyderabad",
+      "New Delhi"
+    ],
+    "answer": 1,
+    "explanation": "GIFT City in Gandhinagar hosts the regulator and India’s first International Financial Services Centre."
+  },
+  {
+    "id": "base-ibbi",
+    "title": "IBBI and the insolvency process",
+    "category": "GK",
+    "source": "IBBI",
+    "url": "https://ibbi.gov.in/about",
+    "summary": "The Insolvency and Bankruptcy Board of India regulates insolvency professionals and processes.",
+    "points": [
+      "The Insolvency and Bankruptcy Code, 2016 created the legal framework.",
+      "IBBI began on 1 October 2016.",
+      "It oversees information utilities and regulates corporate insolvency resolution and liquidation."
+    ],
+    "question": "Which group falls directly under IBBI’s regulatory oversight?",
+    "options": [
+      "Insurance surveyors",
+      "Pension fund managers",
+      "Stockbrokers",
+      "Insolvency professionals"
+    ],
+    "answer": 3,
+    "explanation": "IBBI oversees insolvency professionals, their agencies and information utilities under the Code."
+  },
+  {
+    "id": "base-finance-commission",
+    "title": "How the Finance Commission works",
+    "category": "GK",
+    "source": "Finance Commission",
+    "url": "https://fincomindia.nic.in/constitutional-provisions",
+    "summary": "The Finance Commission recommends how the Union and states should share tax revenues.",
+    "points": [
+      "Article 280 provides for a chairperson and four other members.",
+      "The President constitutes the commission every five years or earlier if necessary.",
+      "It also recommends principles for grants-in-aid to states."
+    ],
+    "question": "Which constitutional article provides for the Finance Commission?",
+    "options": [
+      "Article 148",
+      "Article 275",
+      "Article 280",
+      "Article 324"
+    ],
+    "answer": 2,
+    "explanation": "Article 280 covers the commission’s constitution and functions. Article 275 deals with grants to states."
+  },
+  {
+    "id": "base-cag",
+    "title": "The CAG and public audits",
+    "category": "GK",
+    "source": "CAG",
+    "url": "https://www.cag.gov.in/en/page-constitutional-provisions",
+    "summary": "The Constitution gives the Comptroller and Auditor General of India an independent audit role.",
+    "points": [
+      "Under Article 148, the President appoints the CAG.",
+      "Removal follows the same process and grounds as for a Supreme Court judge.",
+      "Under Article 151, Union audit reports go to the President and state reports to the Governor."
+    ],
+    "question": "To whom does the CAG submit a report on the accounts of a state?",
+    "options": [
+      "The Governor",
+      "The Chief Minister",
+      "The Finance Minister",
+      "The Assembly Speaker"
+    ],
+    "answer": 0,
+    "explanation": "The Governor receives the report and has it laid before the state legislature."
+  },
+  {
+    "id": "base-deposit-insurance",
+    "title": "How deposit insurance works",
+    "category": "Finance",
+    "source": "DICGC",
+    "url": "https://www.dicgc.org.in/FAQs",
+    "summary": "Deposit insurance combines eligible balances held in the same right and capacity at one bank.",
+    "points": [
+      "DICGC includes principal and accrued interest within the insurance limit.",
+      "Opening deposits at different branches of the same bank does not create separate limits.",
+      "The insurance limit applies separately at each insured bank. The bank pays the premium."
+    ],
+    "question": "Meera holds a sole savings account and a sole fixed deposit at two branches of one bank. How does DICGC apply its limit?",
+    "options": [
+      "Once per branch",
+      "Once on the combined balance",
+      "Once per account type",
+      "Only to the fixed deposit"
+    ],
+    "answer": 1,
+    "explanation": "Both accounts belong to Meera in the same capacity at one bank, so their eligible balances are combined."
+  },
+  {
+    "id": "base-rtgs",
+    "title": "RTGS and NEFT settlement",
+    "category": "Finance",
+    "source": "RBI",
+    "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRTGS15102026.pdf",
+    "summary": "RTGS settles payments individually as they arrive. NEFT processes transactions in batches.",
+    "points": [
+      "RTGS stands for Real Time Gross Settlement.",
+      "NEFT stands for National Electronic Funds Transfer.",
+      "RTGS runs around the clock and primarily handles large transfers."
+    ],
+    "question": "A bank settles each payment continuously without grouping it with other instructions. Which system fits?",
+    "options": [
+      "NEFT",
+      "Cheque clearing",
+      "NACH",
+      "RTGS"
+    ],
+    "answer": 3,
+    "explanation": "Gross settlement handles each transaction separately. NEFT groups payment instructions into batches."
+  },
+  {
+    "id": "base-upi",
+    "title": "UPI and the role of NPCI",
+    "category": "Finance",
+    "source": "PIB",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jul/doc2025720589601.pdf",
+    "summary": "The Unified Payments Interface enables instant transfers between bank accounts.",
+    "points": [
+      "The National Payments Corporation of India developed UPI.",
+      "UPI builds on the Immediate Payment Service infrastructure.",
+      "Users can link multiple bank accounts within one app."
+    ],
+    "question": "Which payment infrastructure underlies UPI?",
+    "options": [
+      "IMPS",
+      "NEFT",
+      "RTGS",
+      "SWIFT"
+    ],
+    "answer": 0,
+    "explanation": "NPCI built UPI on the infrastructure of the Immediate Payment Service, or IMPS."
+  },
+  {
+    "id": "base-treasury-bills",
+    "title": "How Treasury bills earn a return",
+    "category": "Finance",
+    "source": "RBI",
+    "url": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79",
+    "summary": "The Government of India issues Treasury bills at a discount and repays face value at maturity.",
+    "points": [
+      "T-bills are short-term money market instruments.",
+      "They pay no periodic coupon.",
+      "An investor who holds a bill to maturity earns the difference between face value and purchase price."
+    ],
+    "question": "A ₹100 Treasury bill costs ₹97.50. What is the gain at maturity before taxes or charges?",
+    "options": [
+      "₹97.50",
+      "₹100",
+      "₹2.50",
+      "₹0"
+    ],
+    "answer": 2,
+    "explanation": "The investor receives ₹100 at maturity after paying ₹97.50. The difference is ₹2.50."
+  },
+  {
+    "id": "base-bond-yields",
+    "title": "Why bond prices and yields move apart",
+    "category": "Finance",
+    "source": "RBI",
+    "url": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79",
+    "summary": "For a fixed set of future payments, a higher purchase price means a lower yield.",
+    "points": [
+      "A fixed-rate bond pays a coupon based on its face value.",
+      "When market yields rise, the price of an existing fixed-rate bond falls, all else equal.",
+      "A standard bond priced below face value has a yield to maturity above its coupon rate."
+    ],
+    "question": "Market yields fall. What happens to the price of an existing fixed-rate bond if other factors stay unchanged?",
+    "options": [
+      "It falls",
+      "It rises",
+      "It stays fixed",
+      "It must equal face value"
+    ],
+    "answer": 1,
+    "explanation": "Buyers will pay more for the same future payments when the market requires a lower return."
+  },
+  {
+    "id": "base-demat",
+    "title": "Demat, trading and bank accounts",
+    "category": "Finance",
+    "source": "SEBI",
+    "url": "https://investor.sebi.gov.in/securities-trading.html",
+    "summary": "An investor uses separate accounts to hold securities, place trades and transfer money.",
+    "points": [
+      "A demat account holds securities electronically through a depository participant.",
+      "A trading account lets a broker execute buy and sell orders.",
+      "The linked bank account handles cash payments and receipts."
+    ],
+    "question": "Which account shows the securities an investor holds electronically?",
+    "options": [
+      "Trading account",
+      "Current account",
+      "Savings account",
+      "Demat account"
+    ],
+    "answer": 3,
+    "explanation": "A demat account records holdings. The trading account handles orders placed through the broker."
+  },
+  {
+    "id": "base-nav",
+    "title": "Calculating mutual fund NAV",
+    "category": "Finance",
+    "source": "SEBI",
+    "url": "https://investor.sebi.gov.in/securities-mf-investments.html",
+    "summary": "Net asset value measures a mutual fund’s net assets per outstanding unit.",
+    "points": [
+      "Start with the market value of the fund’s assets.",
+      "Subtract its liabilities to find net assets.",
+      "Divide net assets by the number of units outstanding."
+    ],
+    "question": "A fund has ₹110 lakh in assets, ₹10 lakh in liabilities and 5 lakh units. What is the NAV?",
+    "options": [
+      "₹22",
+      "₹24",
+      "₹20",
+      "₹100"
+    ],
+    "answer": 2,
+    "explanation": "Net assets are ₹100 lakh. Dividing by 5 lakh units gives ₹20 per unit."
+  },
+  {
+    "id": "base-market-types",
+    "title": "Primary and secondary markets",
+    "category": "Finance",
+    "source": "SEBI",
+    "url": "https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-3%20How%20to%20invest%20in%20Intial%20Public%20Offer_%20Feb%202025.pdf",
+    "summary": "Companies issue securities in the primary market. Investors trade existing securities in the secondary market.",
+    "points": [
+      "An initial public offering, or IPO, is a company’s first public offer of shares.",
+      "In a fresh issue, the issuing company receives the proceeds.",
+      "When investors resell listed shares on an exchange, the seller receives the sale proceeds."
+    ],
+    "question": "Which transaction raises fresh equity capital for a company?",
+    "options": [
+      "Issuing new shares to the public",
+      "Reselling existing shares on an exchange",
+      "A share split",
+      "Moving shares between demat accounts"
+    ],
+    "answer": 0,
+    "explanation": "A fresh issue creates new shares and brings money into the company. A resale passes money to the selling investor."
+  },
+  {
+    "id": "base-mpc",
+    "title": "Who sets the policy repo rate?",
+    "category": "Economy",
+    "source": "RBI",
+    "url": "https://rbi.org.in/Scripts/FS_Overview.aspx?fn=2752",
+    "summary": "India’s Monetary Policy Committee sets the policy repo rate to meet the inflation target.",
+    "points": [
+      "The RBI Governor chairs the six-member committee.",
+      "A meeting requires at least four members.",
+      "Each member has one vote. The Governor has a casting vote if the result is tied."
+    ],
+    "question": "All six MPC members vote and the result is 3–3. Who has the casting vote?",
+    "options": [
+      "The Finance Minister",
+      "The RBI Deputy Governor",
+      "The RBI Governor",
+      "The Finance Secretary"
+    ],
+    "answer": 2,
+    "explanation": "The Governor chairs the MPC and can cast a second vote to resolve a tie."
+  },
+  {
+    "id": "base-repo",
+    "title": "Repo operations and bank liquidity",
+    "category": "Economy",
+    "source": "RBI",
+    "url": "https://rbi.org.in/Scripts/FS_Overview.aspx?fn=2752",
+    "summary": "A repo lets an eligible participant obtain funds from the RBI against approved securities.",
+    "points": [
+      "A repo injects funds into the banking system.",
+      "Government securities can serve as collateral.",
+      "A reverse repo lets the RBI absorb funds against eligible securities."
+    ],
+    "question": "What happens immediately when the RBI provides funds to banks through a repo?",
+    "options": [
+      "Banking system liquidity rises",
+      "Banking system liquidity falls",
+      "The cash reserve ratio rises",
+      "The fiscal deficit falls"
+    ],
+    "answer": 0,
+    "explanation": "The RBI lends funds against eligible collateral, increasing the liquidity available to banks."
+  },
+  {
+    "id": "base-corridor",
+    "title": "The RBI’s interest rate corridor",
+    "category": "Economy",
+    "source": "RBI",
+    "url": "https://rbi.org.in/Scripts/FS_Overview.aspx?fn=2752",
+    "summary": "The policy repo rate sits between the Standing Deposit Facility and the Marginal Standing Facility rates.",
+    "points": [
+      "The Standing Deposit Facility (SDF) rate forms the lower bound.",
+      "The SDF allows eligible participants to park funds overnight without collateral.",
+      "The Marginal Standing Facility (MSF) lets banks borrow overnight at the upper bound."
+    ],
+    "question": "Which sequence shows the RBI’s liquidity corridor from lowest to highest rate?",
+    "options": [
+      "MSF, repo, SDF",
+      "Repo, SDF, MSF",
+      "SDF, MSF, repo",
+      "SDF, repo, MSF"
+    ],
+    "answer": 3,
+    "explanation": "The SDF sets the floor, the repo rate sits in the middle and the MSF sets the ceiling."
+  },
+  {
+    "id": "base-reserves",
+    "title": "Distinguishing CRR from SLR",
+    "category": "Economy",
+    "source": "RBI",
+    "url": "https://rbi.org.in/Scripts/FS_Overview.aspx?fn=2752",
+    "summary": "CRR requires cash balances with the RBI. SLR requires banks to maintain eligible liquid assets in India.",
+    "points": [
+      "CRR means Cash Reserve Ratio.",
+      "The RBI expresses CRR as a percentage of net demand and time liabilities.",
+      "Statutory Liquidity Ratio assets can include cash, gold and eligible government securities."
+    ],
+    "question": "Which requirement specifically calls for a cash balance with the RBI?",
+    "options": [
+      "SLR",
+      "CRR",
+      "MSF",
+      "SDF"
+    ],
+    "answer": 1,
+    "explanation": "CRR specifies the required cash balance with the central bank. SLR allows several types of liquid assets."
+  },
+  {
+    "id": "base-omo",
+    "title": "Open market operations",
+    "category": "Economy",
+    "source": "RBI",
+    "url": "https://rbi.org.in/Scripts/FS_Overview.aspx?fn=2752",
+    "summary": "The RBI can buy or sell government securities outright to change liquidity in the banking system.",
+    "points": [
+      "An outright purchase by the RBI adds funds to the banking system.",
+      "An outright sale by the RBI draws funds out.",
+      "The RBI uses these operations to manage lasting changes in liquidity."
+    ],
+    "question": "Which operation can absorb surplus liquidity on a lasting basis?",
+    "options": [
+      "An RBI repo loan",
+      "An RBI purchase of bonds",
+      "An RBI sale of government securities",
+      "An overnight MSF loan"
+    ],
+    "answer": 2,
+    "explanation": "Buyers pay the RBI for the securities, removing funds from the banking system."
+  },
+  {
+    "id": "base-gdp",
+    "title": "From gross value added to GDP",
+    "category": "Economy",
+    "source": "MoSPI",
+    "url": "https://www.mospi.gov.in/uploads/announcements/announcements_1772117257791_84ae898f-7be2-4b7d-a135-565e1a809513_FAQ_GDP_26022026_1902.pdf",
+    "summary": "Gross domestic product at market prices equals total GVA at basic prices plus net taxes on products.",
+    "points": [
+      "Gross value added (GVA) measures output less intermediate inputs.",
+      "Add taxes on products to total GVA.",
+      "Subtract subsidies on products to obtain GDP at market prices."
+    ],
+    "question": "GVA is ₹900 crore, product taxes are ₹120 crore and product subsidies are ₹20 crore. What is GDP?",
+    "options": [
+      "₹880 crore",
+      "₹1,040 crore",
+      "₹1,020 crore",
+      "₹1,000 crore"
+    ],
+    "answer": 3,
+    "explanation": "Net product taxes are ₹100 crore. Adding that to ₹900 crore of GVA gives ₹1,000 crore."
+  },
+  {
+    "id": "base-cpi",
+    "title": "Reading consumer price inflation",
+    "category": "Economy",
+    "source": "MoSPI",
+    "url": "https://mospi.gov.in/faq",
+    "summary": "The Consumer Price Index tracks the prices of a basket of goods and services that households buy.",
+    "points": [
+      "CPI reflects price changes for household consumption.",
+      "Year-on-year inflation compares the index with the same month a year earlier.",
+      "Divide the index change by the earlier level and multiply by 100 to get the percentage change."
+    ],
+    "question": "CPI rises from 120 to 126 in one year. What is the annual inflation rate?",
+    "options": [
+      "5%",
+      "6%",
+      "4%",
+      "12%"
+    ],
+    "answer": 0,
+    "explanation": "The index gained six points. Dividing 6 by 120 gives 0.05, or 5%."
+  },
+  {
+    "id": "base-deficits",
+    "title": "Three Union Budget deficits",
+    "category": "Economy",
+    "source": "Union Budget",
+    "url": "https://www.indiabudget.gov.in/budgetforbetterindia/images/budget-ebook.pdf",
+    "summary": "Fiscal, revenue and primary deficits measure different gaps in the government’s accounts.",
+    "points": [
+      "Fiscal deficit equals total expenditure minus receipts excluding borrowings.",
+      "Revenue deficit equals revenue expenditure minus revenue receipts.",
+      "Primary deficit equals fiscal deficit minus interest payments."
+    ],
+    "question": "If the fiscal deficit is ₹80 crore and interest payments are ₹35 crore, what is the primary deficit?",
+    "options": [
+      "₹115 crore",
+      "₹45 crore",
+      "₹35 crore",
+      "₹80 crore"
+    ],
+    "answer": 1,
+    "explanation": "Subtracting ₹35 crore in interest from the ₹80 crore fiscal deficit leaves a primary deficit of ₹45 crore."
+  },
+  {
+    "id": "base-pmjdy",
+    "title": "Jan Dhan and financial inclusion",
+    "category": "Schemes",
+    "source": "PIB",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2161401&lang=2&reg=48",
+    "summary": "Pradhan Mantri Jan Dhan Yojana expands access to basic banking for unbanked adults.",
+    "points": [
+      "PMJDY is the National Mission for Financial Inclusion.",
+      "A basic Jan Dhan account has no minimum balance requirement.",
+      "Account holders can receive electronic payments and use a RuPay debit card."
+    ],
+    "question": "Which feature is central to a basic PMJDY account?",
+    "options": [
+      "A guaranteed pension",
+      "A mandatory recurring deposit",
+      "A business loan on opening",
+      "No minimum balance"
+    ],
+    "answer": 3,
+    "explanation": "Removing the minimum balance requirement makes a basic account accessible to people with irregular income."
+  },
+  {
+    "id": "base-pmjjby",
+    "title": "Jeevan Jyoti life insurance",
+    "category": "Schemes",
+    "source": "PIB",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=20",
+    "summary": "Pradhan Mantri Jeevan Jyoti Bima Yojana provides renewable term life insurance.",
+    "points": [
+      "PMJJBY covers death from any cause, subject to scheme conditions.",
+      "The cover runs for one year and can be renewed.",
+      "The subscriber authorises premium collection from a bank or post office account."
+    ],
+    "question": "Which scheme provides term life cover for death from any cause, subject to its conditions?",
+    "options": [
+      "PMJJBY",
+      "PMSBY",
+      "PMJDY",
+      "APY"
+    ],
+    "answer": 0,
+    "explanation": "PMJJBY provides term life insurance. PMSBY focuses on accidental death and specified disabilities."
+  },
+  {
+    "id": "base-pmsby",
+    "title": "Suraksha personal accident cover",
+    "category": "Schemes",
+    "source": "PIB",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=20",
+    "summary": "Pradhan Mantri Suraksha Bima Yojana covers accidental death and specified permanent disabilities.",
+    "points": [
+      "PMSBY offers a year of renewable personal accident cover.",
+      "The subscriber authorises an automatic premium debit.",
+      "An individual can enrol through only one eligible account even if they hold several."
+    ],
+    "question": "Which event specifically falls within the scope of PMSBY?",
+    "options": [
+      "Loss of farm income",
+      "Retirement",
+      "Permanent disability from an accident",
+      "A fall in mutual fund value"
+    ],
+    "answer": 2,
+    "explanation": "PMSBY covers accidental death and specified permanent disabilities resulting from an accident."
+  },
+  {
+    "id": "base-apy",
+    "title": "Atal Pension Yojana",
+    "category": "Schemes",
+    "source": "PIB",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&lang=1&reg=20",
+    "summary": "APY is a voluntary pension scheme with a guaranteed minimum monthly pension from age 60.",
+    "points": [
+      "The scheme targets retirement income security, especially for workers in the unorganised sector.",
+      "The subscriber chooses a pension amount from the available options.",
+      "The contribution depends on the pension selected and the age at joining."
+    ],
+    "question": "What determines the required contribution under Atal Pension Yojana?",
+    "options": [
+      "Bank branch and district",
+      "Entry age and chosen pension",
+      "Occupation and home state",
+      "Land ownership and crop type"
+    ],
+    "answer": 1,
+    "explanation": "The chosen pension and the time available to contribute before age 60 determine the contribution."
+  },
+  {
+    "id": "base-pmmy",
+    "title": "MUDRA loans for small businesses",
+    "category": "Schemes",
+    "source": "PIB",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240159&lang=2&reg=48",
+    "summary": "Pradhan Mantri MUDRA Yojana helps small businesses access collateral-free credit.",
+    "points": [
+      "The government launched PMMY in April 2015.",
+      "Eligible activities include manufacturing, trade, services and activities allied to agriculture.",
+      "Banks, non-banking financial companies and microfinance institutions can provide the loans."
+    ],
+    "question": "An entrepreneur needs collateral-free credit for a small tailoring business. Which scheme best fits?",
+    "options": [
+      "PMMY",
+      "PMJJBY",
+      "PMSBY",
+      "APY"
+    ],
+    "answer": 0,
+    "explanation": "Tailoring is an income-generating business activity. PMMY provides credit through participating lenders."
+  },
+  {
+    "id": "base-pm-kisan",
+    "title": "PM-KISAN and farm income support",
+    "category": "Schemes",
+    "source": "PM-KISAN",
+    "url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
+    "summary": "Pradhan Mantri Kisan Samman Nidhi provides income support to eligible landholding farmer families.",
+    "points": [
+      "PM-KISAN is a Central Sector scheme.",
+      "Eligibility depends on cultivable landholding and the scheme’s exclusions.",
+      "The government transfers the benefit directly into eligible beneficiaries’ bank accounts."
+    ],
+    "question": "How does PM-KISAN deliver income support?",
+    "options": [
+      "Discounted crop insurance",
+      "An interest subsidy on loans",
+      "A grant to the village council",
+      "Direct transfer to a bank account"
+    ],
+    "answer": 3,
+    "explanation": "PM-KISAN uses Direct Benefit Transfer to credit eligible farmer families’ accounts."
+  },
+  {
+    "id": "base-ridf",
+    "title": "The Rural Infrastructure Development Fund",
+    "category": "Schemes",
+    "source": "NABARD",
+    "url": "https://www.nabard.org/auth/writereaddata/File/FAQs.pdf",
+    "summary": "The government set up RIDF within NABARD in 1995–96 to help states complete rural projects.",
+    "points": [
+      "Early projects included irrigation, soil conservation and watershed management.",
+      "Funding comes from bank deposits linked to shortfalls in priority sector lending.",
+      "Eligible projects also cover social infrastructure and rural connectivity."
+    ],
+    "question": "Which shortfall is linked to scheduled commercial bank deposits in RIDF?",
+    "options": [
+      "Tax collections",
+      "Priority sector lending",
+      "Government revenue",
+      "Pension contributions"
+    ],
+    "answer": 1,
+    "explanation": "The RBI links these deposits to banks’ priority sector lending shortfalls. NABARD uses the fund for rural infrastructure."
+  },
+  {
+    "id": "base-chandrayaan",
+    "title": "Chandrayaan-3 on the Moon",
+    "category": "Science",
+    "source": "ISRO",
+    "url": "https://www.isro.gov.in/ISRO_EN/Chandrayaan3_Details.html",
+    "summary": "Chandrayaan-3 demonstrated a lunar soft landing and rover operations on the surface.",
+    "points": [
+      "ISRO used the LVM3-M4 launch vehicle.",
+      "The propulsion module carried the lander towards its lunar orbit.",
+      "The rover’s APXS and LIBS instruments studied the elements in lunar surface material."
+    ],
+    "question": "What did the rover instruments APXS and LIBS investigate on Chandrayaan-3?",
+    "options": [
+      "Solar wind",
+      "Earth’s atmosphere",
+      "The elemental composition of lunar material",
+      "Satellite positioning accuracy"
+    ],
+    "answer": 2,
+    "explanation": "The two instruments analysed elements in the lunar surface material near the landing site."
+  },
+  {
+    "id": "base-aditya",
+    "title": "Aditya-L1 and solar observation",
+    "category": "Science",
+    "source": "ISRO",
+    "url": "https://www.isro.gov.in/halo-orbit-insertion-adtya-l1.html",
+    "summary": "Aditya-L1 studies the Sun from a halo orbit around the Sun–Earth L1 point.",
+    "points": [
+      "The observatory entered its halo orbit on 6 January 2024.",
+      "L1 is roughly 1.5 million kilometres from Earth towards the Sun.",
+      "The orbit allows a continuous view of the Sun and measurements of the solar wind."
+    ],
+    "question": "Why did ISRO select a halo orbit around Sun–Earth L1 for Aditya-L1?",
+    "options": [
+      "To map lunar soil",
+      "To observe the Sun continuously",
+      "To relay regional navigation signals",
+      "To sample the atmosphere of Mars"
+    ],
+    "answer": 1,
+    "explanation": "The L1 location gives the observatory an unobstructed view of the Sun for long observations."
+  },
+  {
+    "id": "base-navic",
+    "title": "NavIC and regional navigation",
+    "category": "Science",
+    "source": "ISRO",
+    "url": "https://www.isro.gov.in/IRNSS_Programme.html",
+    "summary": "NavIC is India’s regional satellite navigation system, also known as IRNSS.",
+    "points": [
+      "The primary service area covers India and extends about 1,500 km beyond its boundaries.",
+      "The Standard Positioning Service is available to all users.",
+      "Only authorised users can access the encrypted Restricted Service."
+    ],
+    "question": "Which NavIC service is open to all users?",
+    "options": [
+      "Restricted Service",
+      "Precision Timing Service",
+      "Authorised Positioning Service",
+      "Standard Positioning Service"
+    ],
+    "answer": 3,
+    "explanation": "NavIC offers the Standard Positioning Service to the public and reserves the Restricted Service for authorised users."
+  },
+  {
+    "id": "base-mars",
+    "title": "India’s Mars Orbiter Mission",
+    "category": "Science",
+    "source": "ISRO",
+    "url": "https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html",
+    "summary": "The Mars Orbiter Mission was India’s first interplanetary mission.",
+    "points": [
+      "ISRO launched the spacecraft on 5 November 2013.",
+      "The launch vehicle was PSLV-C25.",
+      "The mission tested autonomous flight and the ability to enter orbit around Mars."
+    ],
+    "question": "Which launch vehicle carried India’s Mars Orbiter Mission?",
+    "options": [
+      "PSLV-C25",
+      "LVM3-M4",
+      "PSLV-C30",
+      "GSLV-F10"
+    ],
+    "answer": 0,
+    "explanation": "PSLV-C25 launched the Mars orbiter in 2013. PSLV-C30 later carried AstroSat."
+  },
+  {
+    "id": "base-astrosat",
+    "title": "AstroSat across the spectrum",
+    "category": "Science",
+    "source": "ISRO",
+    "url": "https://www.isro.gov.in/ISRO_EN/AstroSat.html",
+    "summary": "AstroSat was India’s first dedicated astronomy mission.",
+    "points": [
+      "ISRO launched it in September 2015 aboard PSLV-C30.",
+      "Its instruments cover ultraviolet, optical and X-ray bands.",
+      "The satellite can observe a celestial source in several bands at the same time."
+    ],
+    "question": "Which capability distinguishes AstroSat as an astronomy observatory?",
+    "options": [
+      "Mapping subsurface lunar ice",
+      "Sending positioning signals",
+      "Simultaneous observation in several wavelength bands",
+      "Collecting Martian soil"
+    ],
+    "answer": 2,
+    "explanation": "AstroSat combines ultraviolet, optical and X-ray observations on one satellite."
+  },
+  {
+    "id": "base-ramsar",
+    "title": "The Ramsar Convention on Wetlands",
+    "category": "Environment",
+    "source": "PIB",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160558&lang=2&reg=48",
+    "summary": "The Ramsar Convention provides a framework for protecting wetlands and using them wisely.",
+    "points": [
+      "Countries adopted the treaty in Ramsar, Iran, in 1971.",
+      "The convention entered into force in 1975.",
+      "India joined the convention on 1 February 1982."
+    ],
+    "question": "Which treaty focuses on the conservation and wise use of wetlands?",
+    "options": [
+      "Ramsar Convention",
+      "Montreal Protocol",
+      "Paris Agreement",
+      "Kyoto Protocol"
+    ],
+    "answer": 0,
+    "explanation": "Countries adopted the Convention on Wetlands in Ramsar, Iran, in 1971."
+  },
+  {
+    "id": "base-montreal",
+    "title": "The Montreal Protocol and ozone",
+    "category": "Environment",
+    "source": "UNEP",
+    "url": "https://ozone.unep.org/treaties/montreal-protocol",
+    "summary": "The Montreal Protocol protects the ozone layer by phasing out chemicals that damage it.",
+    "points": [
+      "Countries signed the protocol in 1987. It took effect in 1989.",
+      "Controls cover both the production and consumption of ozone-depleting substances.",
+      "The Kigali Amendment added a phasedown of hydrofluorocarbons (HFCs), potent greenhouse gases."
+    ],
+    "question": "Which substances did the Kigali Amendment target for a phasedown?",
+    "options": [
+      "Carbon dioxide",
+      "Sulphur dioxide",
+      "Methane",
+      "Hydrofluorocarbons"
+    ],
+    "answer": 3,
+    "explanation": "HFCs contribute to warming despite causing no ozone depletion. The amendment brought them under the protocol."
+  },
+  {
+    "id": "base-paris",
+    "title": "The Paris Agreement and NDCs",
+    "category": "Environment",
+    "source": "UNFCCC",
+    "url": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+    "summary": "Countries adopted the Paris Agreement at the 2015 UN climate conference, COP21.",
+    "points": [
+      "The agreement took effect in 2016.",
+      "Its temperature goals are to keep warming well below 2°C above pre-industrial levels and strive for 1.5°C.",
+      "Countries submit national climate plans, called nationally determined contributions, on a five-year cycle."
+    ],
+    "question": "How often does the Paris Agreement call for a new nationally determined contribution?",
+    "options": [
+      "Every year",
+      "Every five years",
+      "Every seven years",
+      "Every ten years"
+    ],
+    "answer": 1,
+    "explanation": "The agreement follows a five-year cycle. Each new national plan should increase climate ambition."
+  },
+  {
+    "id": "base-biodiversity",
+    "title": "The three aims of the biodiversity treaty",
+    "category": "Environment",
+    "source": "CBD",
+    "url": "https://www.cbd.int/convention/articles/default.shtml?a=cbd-01&lg=0",
+    "summary": "Article 1 of the Convention on Biological Diversity sets out three linked objectives.",
+    "points": [
+      "Conserve biological diversity.",
+      "Use the components of biodiversity sustainably.",
+      "Share benefits from the use of genetic resources fairly and equitably."
+    ],
+    "question": "Which objective accompanies conservation and sustainable use under the Convention on Biological Diversity?",
+    "options": [
+      "Setting a global carbon price",
+      "Phasing out ozone-depleting chemicals",
+      "Sharing benefits from genetic resources fairly",
+      "Setting ocean shipping limits"
+    ],
+    "answer": 2,
+    "explanation": "The third objective addresses how people share the benefits of using genetic resources."
+  },
+  {
+    "id": "base-kyoto",
+    "title": "The Kyoto Protocol and emissions targets",
+    "category": "Environment",
+    "source": "UNFCCC",
+    "url": "https://unfccc.int/process-and-meetings/the-kyoto-protocol",
+    "summary": "The Kyoto Protocol set binding emissions targets for industrialised countries and economies in transition.",
+    "points": [
+      "Countries adopted the protocol at COP3 in 1997.",
+      "The protocol entered into force in 2005.",
+      "Its targets put the UN Framework Convention on Climate Change into practice."
+    ],
+    "question": "Which climate instrument did countries adopt at COP3 in 1997?",
+    "options": [
+      "Kyoto Protocol",
+      "Paris Agreement",
+      "Kigali Amendment",
+      "Montreal Protocol"
+    ],
+    "answer": 0,
+    "explanation": "COP3 adopted the Kyoto Protocol in December 1997. The protocol took effect in February 2005."
+  }
+]
